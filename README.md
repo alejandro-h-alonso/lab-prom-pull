@@ -1,0 +1,1 @@
+lab-prom-pull probes http redirects with a short timeout and prints plain output.
