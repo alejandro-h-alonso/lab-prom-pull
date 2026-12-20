@@ -1,0 +1,9 @@
+# alejandro-h-alonso/lab-prom-pull
+.idea/
+.cache/
+dist/
+.env.local
+.direnv/
+.vscode/
+bin/
+*.test
